@@ -1,6 +1,6 @@
 # Working on HENA
 
-HENA investigates whether many small reasoning units can learn sparse communication, bounded differentiable memory and useful hierarchy from local rules. It is the swarm layer of the Causality research family: the intended first swarm would compose stock open-weight models through MUON's unit interface, with MONAD supplying formal types and Reckon measuring records. Today the kernel only re-exports dependencies and implements no scheduler, routing policy or swarm store: routing, shared memory and scheduling are the work in front of it, and emergent hierarchy is the hypothesis they test.
+HENA investigates whether many small reasoning units can learn sparse communication, bounded differentiable memory and useful hierarchy from local rules. It is the swarm layer of the Causality research family: the intended first swarm would compose stock open-weight models through MUON's unit interface, with MONAD supplying formal types and Reckon measuring records. Today the kernel only re-exports the MONAD, MUON and Reckon kernels; routing, shared memory, scheduling and the swarm's store are the work in front of it, and emergent hierarchy is the hypothesis they test.
 
 Start with the [README](README.md), [development overview](docs/index.md) and [build guide](docs/building.md). The overview explains the proposed responsibilities and comparisons; the [kernel manifest](kernel/Cargo.toml) and [crate root](kernel/src/lib.rs) show what actually compiles.
 

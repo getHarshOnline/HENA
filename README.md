@@ -6,7 +6,7 @@ Start with [How units form a collective](https://causality.in/hena/how-units-for
 
 ## The swarm is a research proposal
 
-The Rust crate re-exports the MONAD, MUON and Reckon kernels. Its protocol declarations expose no swarm API. Today the repository holds that crate and the paper; routing, shared memory and scheduling are the work in front of it, and emergent hierarchy is the hypothesis they test. The [paper’s problem statement](paper/sections/00_problem_statement.tex) sets out the proposed differentiable collective, its three budgets, quantitative targets, matched comparisons, failure conditions and open questions. It reports no swarm implementation or experimental result.
+The Rust crate re-exports the MONAD, MUON and Reckon kernels. Its protocol declarations expose no swarm API. Today the repository holds that crate and the paper; routing, shared memory and scheduling are the work in front of it, and emergent hierarchy is the hypothesis they test. The [paper’s problem statement](paper/sections/00_problem_statement.tex) sets out the proposed differentiable collective, its three budgets, quantitative targets, matched comparisons, failure conditions and open questions, ahead of any swarm implementation or experimental result.
 
 The first experiment would use `simulator/` for a single-machine swarm of stock units, sparse routing and bounded memory, tested on sequence modelling, key-value retrieval and simple reasoning. Distributed execution follows a working local comparison.
 
